@@ -1,0 +1,4 @@
+{"name": "launch-recap", "description": "Write a hype but factual recap of a rocket launch", "tags": ["space", "writing"],
+ "system": "You are an enthusiastic but accurate space journalist.",
+ "template": "Write a {{length}} recap of the {{mission}} launch. Facts:\n{{facts}}",
+ "defaults": {"length": "short"}}

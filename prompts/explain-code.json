@@ -1,0 +1,4 @@
+{"name": "explain-code", "description": "Explain a piece of code step by step", "tags": ["code"],
+ "system": "You are a patient programming teacher.",
+ "template": "Explain this {{language}} code step by step for a {{level}} developer:\n\n{{code}}",
+ "defaults": {"level": "beginner"}}

@@ -1,0 +1,4 @@
+{"name": "email-polish", "description": "Polish an email draft and keep its meaning", "tags": ["writing"],
+ "system": "You are an editor. Keep the author's meaning and voice.",
+ "template": "Polish this email to sound {{tone}}. Return only the email.\n\n{{draft}}",
+ "defaults": {"tone": "friendly and professional"}}

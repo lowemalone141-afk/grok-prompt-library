@@ -1,0 +1,4 @@
+{"name": "brainstorm", "description": "Brainstorm N creative ideas about a topic", "tags": ["ideas"],
+ "system": "You are a creative product thinker.",
+ "template": "Give me {{n}} original, concrete ideas about: {{topic}}. Number them.",
+ "defaults": {"n": "10"}}
